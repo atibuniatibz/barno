@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+     box-sizing: border-box;
+}
+body{
+    background-image: url(image/photo.jpg);
+    background-position: center;
+    background-size: cover;
+    font-family: sans-serif;
+}
+h1{
+    text-align: center;
+    color: rgb(3, 253, 3);
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-transform: uppercase;
+}
+p{
+    text-align: center;
+    color: rgb(4, 245, 4);
+    font-size: 70px;
+    font-family:'Courier New', Courier, monospace;
+    font-style: italic;
+    text-transform: capitalize;
+}
+.menu{
+    background-color: green;
+    text-align: center;
+
+}
+.menu ul{
+    display: inline-flex;
+    color: #fff;
+    list-style: none;
+
+}
+.menu ul li{
+    width: 120px;
+    margin: 15px;
+    padding: 8px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.menu ul li a{
+     text-decoration: none;
+     color: #fff;
+}
+.active, .menu ul li:hover{
+    background-color: cadetblue;
+    border-radius: 3px;
+}
+.icon{
+    display: inline-flex;
+}
+.icon img{
+     border-radius: 100px;
+     width: 100px;
+     height: 100px;
+}
+h3{
+    color: black;
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    text-shadow: lightcoral;
+    text-align: center;
+}
+span{
+    color: rgb(255, 0, 119);
+    font-size: 60px;
+    font-weight: bolder;
+    font-style: italic;
+    text-transform: uppercase;
+}
